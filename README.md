@@ -2,6 +2,8 @@
 
 A modern portfolio website showcasing my data science projects, skills, and expertise.
 
+**Live Portfolio:** [https://Fernando1981-fern.github.io/portfolio-website/](https://Fernando1981-fern.github.io/portfolio-website/)
+
 ## About Me
 
 I'm an aspiring Data Scientist with hands-on experience in Python, SQL, Machine Learning, Statistics, and Data Visualization. I have completed multiple end-to-end data science projects focused on solving real business problems through predictive analytics and data-driven decision-making.
