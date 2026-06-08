@@ -35,7 +35,7 @@ I'm an aspiring Data Scientist with hands-on experience in Python, SQL, Machine 
 - **Programming**: Python, SQL
 - **Machine Learning**: Classification, Regression, Time Series Forecasting
 - **Data Analysis**: Pandas, NumPy, Statistical Analysis
-- **Visualization**: Matplotlib, Seaborn, Tableau/Power BI
+- **Visualization**: Matplotlib, Seaborn, Exploratory Data Analysis (EDA), Statistical Analysis
 - **Tools**: Scikit-learn, CatBoost, LightGBM, Jupyter Notebooks
 - **Databases**: MySQL, PostgreSQL
 
